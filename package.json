@@ -1,0 +1,14 @@
+{
+  "name": "daily-net",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Phone-first calorie, workout and family-time tracker with a Gaming Time Bank",
+  "scripts": {
+    "test": "node tests/bank.test.js",
+    "check": "node -e \"const s=require('fs').readFileSync('index.html','utf8');const m=s.match(/<script>([\\s\\S]*)<\\/script>/);new Function(m[1]);console.log('script parses')\"",
+    "serve": "python3 -m http.server 8000"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
